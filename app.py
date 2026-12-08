@@ -283,26 +283,30 @@ st.markdown(
         display: grid !important;
         grid-template-columns: repeat(6, minmax(0, 1fr));
         gap: 6px;
-        background: {PINK_DARK};
-        border: 1px solid {PINK_DARK};
+        background: #E8F0EA;
+        border: 1px solid #CBDACF;
         border-radius: 15px;
         padding: 7px;
         margin-bottom: 25px;
-        box-shadow: 0 7px 18px rgba(23, 61, 49, 0.15);
+        box-shadow: 0 6px 16px rgba(23, 61, 49, 0.1);
     }}
 
     div[role="radiogroup"] label[data-baseweb="radio"] {{
         display: flex;
         align-items: center;
         justify-content: center;
-        min-height: 52px;
-        background: transparent;
-        border: 1px solid transparent;
+        min-height: 54px;
+        background: {WHITE};
+        border: 1px solid #D8E3DB;
         border-radius: 9px;
-        color: {WHITE} !important;
-        padding: 10px 8px;
+        color: {NAVY} !important;
+        padding: 11px 8px;
         margin: 0;
-        transition: background-color 0.18s ease, color 0.18s ease;
+        transition:
+            background-color 0.18s ease,
+            border-color 0.18s ease,
+            color 0.18s ease,
+            box-shadow 0.18s ease;
     }}
 
     div[role="radiogroup"] label[data-baseweb="radio"] > div:first-child {{
@@ -310,24 +314,34 @@ st.markdown(
     }}
 
     div[role="radiogroup"] label[data-baseweb="radio"]:hover {{
-        background: rgba(255, 255, 255, 0.13);
-        color: {WHITE} !important;
+        background: #FBF5E7;
+        border-color: {PINK};
+        color: {NAVY} !important;
     }}
 
     div[role="radiogroup"] label[data-baseweb="radio"]:has(input:checked) {{
-        background: {PINK};
-        border-color: #E5C780;
-        color: {NAVY} !important;
-        font-weight: 700;
-        box-shadow: 0 2px 6px rgba(12, 42, 30, 0.2);
+        background: {PINK_DARK};
+        border-color: {PINK};
+        color: {WHITE} !important;
+        font-weight: 800;
+        box-shadow: 0 3px 8px rgba(12, 42, 30, 0.2);
     }}
 
     div[role="radiogroup"] label[data-baseweb="radio"] p {{
-        color: inherit !important;
-        font-size: 14px;
-        font-weight: 700;
+        font-size: 15px;
+        font-weight: 750;
         margin: 0;
         white-space: nowrap;
+    }}
+
+    div[role="radiogroup"] label[data-baseweb="radio"]
+    [data-testid="stMarkdownContainer"] p {{
+        color: {NAVY} !important;
+    }}
+
+    div[role="radiogroup"] label[data-baseweb="radio"]:has(input:checked)
+    [data-testid="stMarkdownContainer"] p {{
+        color: {WHITE} !important;
     }}
 
     div[role="radiogroup"] label[data-baseweb="radio"]:has(input:focus-visible) {{
