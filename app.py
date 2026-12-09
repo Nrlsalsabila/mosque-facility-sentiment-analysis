@@ -24,7 +24,7 @@ st.set_page_config(
 # ============================================================
 
 BASE_DIR = Path(__file__).resolve().parent
-CSV_PATH = BASE_DIR / "mosuqe facilites csv.csv"
+CSV_PATH = BASE_DIR / "mosuqe facilites analysis csv.csv"
 
 # ============================================================
 # 3. COLOUR PALETTE
